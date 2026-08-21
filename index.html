@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Cyber Cafe - Portal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { display: flex; height: 100vh; overflow: hidden; }
+
+        /* Left Side: Login Form (White & Saffron Accents) */
+        .login-container {
+            width: 40%;
+            background: #ffffff;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-right: 5px solid #FF9933; /* Saffron border */
+        }
+        .brand-title { font-size: 1.4rem; font-weight: bold; color: #FF9933; margin-bottom: 30px; text-align: center; }
+        .input-group { margin-bottom: 20px; }
+        .input-group input { width: 100%; padding: 12px; border: 2px solid #138808; border-radius: 8px; outline: none; }
+        .login-btn { width: 100%; padding: 12px; background: #FF9933; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+        .login-btn:hover { background: #e6892e; }
+
+        /* Right Side: Services Dashboard (Tiranga Theme) */
+        .dashboard-container {
+            width: 60%;
+            background: linear-gradient(135deg, #FF9933, #ffffff, #138808);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .dashboard-container h1 { color: #000; font-size: 2.5rem; margin-bottom: 10px; }
+        .dashboard-container p { color: #333; font-weight: 500; margin-bottom: 25px; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+        .service-card {
+            background: white;
+            border: 2px solid #138808;
+            padding: 15px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .service-card:hover { background: #f0fff0; }
+        .service-info h4 { color: #FF9933; }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="brand-title">🌐 Krishna Cyber Cafe</div>
+        <form>
+            <div class="input-group"><input type="text" placeholder="Username/Mobile"></div>
+            <div class="input-group"><input type="password" placeholder="Password"></div>
+            <button type="submit" class="login-btn">LOGIN</button>
+        </form>
+    </div>
+
+    <div class="dashboard-container">
+        <h1>Welcome.</h1>
+        <p>Krishna Cyber Cafe Services Hub</p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-info"><h4>⚡ Electric Bill</h4></div>
+                <div>➔</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info"><h4>🆔 Aadhaar Services</h4></div>
+                <div>➔</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info"><h4>🚗 Vehicle/RC</h4></div>
+                <div>➔</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info"><h4>🌾 Farmer ID</h4></div>
+                <div>➔</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
